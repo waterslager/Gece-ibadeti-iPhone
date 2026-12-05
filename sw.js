@@ -1,4 +1,4 @@
-const CACHE = "teheccud-v27";
+const CACHE = "teheccud-v28";
 const SHELL = ["./", "./index.html"];
 const ASSETS = [...SHELL, "./manifest.json", "./192.png", "./512.png", "./maskable-192.png", "./maskable-512.png"];
 
